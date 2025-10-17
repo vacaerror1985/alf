@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selección de Rol</title>
+  <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+  <style>
+    /* Fondo con degradado azul */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #2e9eff, #46e3ff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      color: #000000;
+    }
+
+    h1 {
+      margin-bottom: 50px;
+      font-size: 2.5em;
+    }
+
+    .container {
+      display: flex;
+      gap: 60px;
+      margin-bottom: 40px;
+    }
+
+    .role {
+      text-align: center;
+      text-decoration: none;
+      color: black;
+    }
+
+    .circle {
+      background-color: white;
+      border-radius: 50%;
+      width: 130px;
+      height: 130px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .circle:hover {
+      transform: scale(1.1);
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .circle img {
+      width: 70px;
+      height: 70px;
+    }
+
+    .role-name {
+      font-weight: bold;
+      text-decoration: underline;
+      margin-top: 15px;
+      font-size: 18px;
+      color: white;
+    }
+
+    .back-button {
+      background-color: #a2e5ff;
+      color: black;
+      border: 2px solid black;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>¿A qué te dedicas?</h1>
+
+  <div class="container">
+    <!-- Estudiante -->
+    <a class="role" href="./registro.html">
+      <div class="circle">
+        <img src="https://img.icons8.com/ios-filled/100/graduation-cap.png" alt="Estudiante">
+      </div>
+      <div class="role-name">Estudiante</div>
+    </a>
+
+    <!-- Docente -->
+    <a class="role" href="docente.html">
+      <div class="circle">
+        <img src="https://img.icons8.com/ios-filled/100/user.png" alt="Docente">
+      </div>
+      <div class="role-name">Docente</div>
+    </a>
+  </div>
+
+  <button class="back-button" onclick="window.history.back()">REGRESAR</button>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar Sesión</title>
+  <link rel="stylesheet" href="./style/inicioSesion.css">
+  <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+</head>
+
+<body>
+  <!-- Fondo -->
+  <div class="background">
+    <div class="overlay"></div>
+  </div>
+
+  <!-- Contenedor del formulario -->
+  <div class="login-box">
+    <h2>Iniciar Sesión</h2>
+    <form>
+      <div class="input-box">
+        <input type="email" placeholder="Correo electrónico" id="email" required>
+      </div>
+      <div class="input-box">
+        <input type="password" placeholder="Contraseña" id="password" required>
+      </div>
+
+      <div class="options">
+        <a href="./contraseña.html">¿Olvidaste tu contraseña?</a>
+      </div>
+
+      <button type="button" onclick="Enviar(event)">Ingresar</button>
+
+      <p class="register">¿No tienes una cuenta? <a href="./prerRegistre.html">Regístrate</a></p>
+    </form>
+  </div>
+  <script src="./script/login.js"></script>
+</body>
+
+</html>

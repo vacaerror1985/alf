@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrarse</title>
+  <link rel="stylesheet" href="./style/registro.css">
+  <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+</head>
+
+<body>
+  <!-- Contenedor del formulario -->
+  <div class="login-box">
+    <h2>Registrarse<h2>
+        <form>
+          <div class="input-box">
+            <input type="text" placeholder="Nombre" id="nombre">
+          </div>
+
+          <div class="input-box">
+            <input type="text" placeholder="Apellido" id="apellido" required>
+          </div>
+
+          <div class="input-box">
+            <input type="text" placeholder="Tarjeta de identidad" id="document" required>
+          </div>
+
+          <div class="input-box">
+            <select id="institucion" required>
+              <option value="" disabled selected>Seleccione su institución</option>
+              <option value="central">INSTITUCIÓN EDUCATIVA JOSÉ ANTONIO GALÁN</option>
+              <option value="sanmartin">INSTITUCIÓN EDUCTIVA LA CANDELARIA</option>
+              <option value="esperanza">INSTITUCIÓN EDUCATIVA MARÍA DE LOS ÁNGELAS CANO MÁRQUEZ</option>
+              <option value="industrial"> INSTITUCION EDUCATIVA FÉ Y ALEGRIA JOSE MARIA VELAZ</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA BARRIO SANTA CRUZ</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA GABRIEL RESTREPO MORENO</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA SAN AGUSTIN</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA JUAN DE LA CRUZ POSADA</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA CARACAS</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA JAVIERA LONDOÑO SEVILLA</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA GILBERTO ALZATE AVENDAÑO </option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA SAN JUAN BAUTISTA DE LA SALLE</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA CARLOS VIECO ORTIZ</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA JUAN DE DIOS COCK</option>
+              <option value="sanmartin">SECCION ESCUELA CARLOS OBANDO VELASCO </option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA SAMUEL BARRIENTOS</option>
+              <option value="sanmartin">INSTITUCIÓN EDUCTIVA LA CANDELARIA</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA SAN FRANCISCO DE ASIS </option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA MATER DEI</option>
+              <option value="sanmartin">SECCION ESCUELA SOFIA OSPINA DE NAVARRO</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA OCTAVIO HARRY - JACQUELINE KENNEDY</option>
+              <option value="sanmartin">SECCION ESCUELA SIMONA DUQUE</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA SANTA ROSA DE LIMA/option>
+              <option value="sanmartin">IINSTITUCION EDUCATIVA JOSE MARIA BRAVO MARQUEZ</option>
+              <option value="sanmartin">SECCION ESCUELA PORFIRIO BARBA JACOB</option>
+              <option value="sanmartin">INSTITUTO TECNICO INDUSTRIAL PASCUAL BRAVO</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA CAMPO VALDES</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVARODRIGO CORREA PALACIO </option>
+
+              <option value="sanmartin">SECCION ESCUELA LA FRONTERA</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA CONCEJO DE MEDELLIN </option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA ANA DE CASTRILLON </option>
+              <option value="sanmartin">SECCION ESCUELA ALEJANDRO ECHAVARRIA</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA AMERICA</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA BARRIO SANTANDER</option>
+              <option value="sanmartin">SECCION ESCUELA LAS PLAYAS</option>
+              <option value="sanmartin">SECCION ESCUELA AGRIPINA MONTES DEL VALLE</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA ALFONSO LOPEZ PUMAREJO</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA MAESTRO PEDRO NEL GOMEZ </option>
+              <option value="sanmartin">SECCION ESCUELA FE Y ALEGRIA GRANIZAL</option>
+              <option value="sanmartin">SECCION ESCUELA TRICENTENARIO</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA STELLA VELEZ LONDOÑO</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA JORGE ELIECER GAITAN</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA SOL DE ORIENTE /option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA JOSE MARIA ESPINOSA PRIETO - CASD</option>
+              <option value="sanmartin">SECCION ESCUELA PORFIRIO BARBA JACOB</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA PBRO ANTONIO JOSE BERNAL LONDOÑO SJ</option>
+              <option value="sanmartin">INSTITUCION EDUCATIVA JESUS MARIA VALLE</option>
+              <option value="sanmartin"> CENTRO EDUCATIVO QUEBRADA LARGA</option>
+
+
+
+
+            </select>
+
+             <div class="input-box">
+            <input type="email" placeholder="Correo electrónico" id="email" required>
+          </div>
+
+           <div class="input-box">
+            <input type="password" placeholder="Contraseña" id="password" required>
+          </div>
+          </div>
+
+          <div class="options">
+            <label><input type="checkbox"> Aceptar términos y condiciones</label>
+          </div>
+
+          <button type="button" onclick="Enviar(event)">Ingresar</button>
+
+          <p class="register">¿Ya tienes una cuenta? <a href="./inicioSesion.html">Inicia Sesion</a></p>
+        </form>
+        <script src="./script/registre.js"></script>
+  </div>
+</body>
+
+</html>

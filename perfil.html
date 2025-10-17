@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Perfil - ALF</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="header">
+        <section class="container header__container">
+            <a href="#">
+                <div class="header__logo">
+                    <img id="logo" src="./img/Logo proyecto Alf.png" alt="">
+                    <p>Proyecto ALF</p>
+                </div>
+            </a>
+
+            <nav>
+                <i class="header__logo header__open"></i>
+                <ul class="header__menu">
+                    <li class="header__close">
+                        <i class="header__logo">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="48"
+                                height="48" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M18 6l-12 12"></path>
+                                <path d="M6 6l12 12"></path>
+                            </svg>
+                        </i>
+                    </li>
+
+                    <li><a class="header__link header__link--active" href="./indexLogin.html">Inicio</a></li>
+                    <li><a class="header__link" href="./indexLogin.html">Alfabetización</a></li>
+                    <li><a class="header__link" href="./actividades.html">Actividades</a></li>
+                    <li><a class="header__link" href="./horas.html">Horas</a></li>
+                    <li><a class="header__link" href="./indexLogin.html">Impactos</a></li>
+                    <li><a class="header__link" href="./indexLogin.html">Sobre Nosotros</a></li>
+                </ul>
+            </nav>
+
+            <!-- 🔹 Menú de usuario (único) -->
+            <div class="user-menu">
+                <div class="user-avatar">
+                    <img id="fotoUsuario" src="./img/icon.png" alt="Usuario">
+                </div>
+                <ul class="dropdown">
+                    <li><a href="./perfil.html">👤 Perfil</a></li>
+                    <li id="cerrarSesionMenu">🚪 Cerrar sesión</li>
+                </ul>
+            </div>
+        </section>
+    </header>
+
+    <main class="perfil">
+        <h2>PERFIL</h2>
+        <div class="contenido-perfil">
+            <!-- Columna izquierda -->
+            <div class="columna-izquierda">
+                <!-- Foto principal -->
+                <img id="fotoPerfil" src="avatar.png" alt="Foto de perfil" class="avatar" />
+
+                <!-- Botón de cambiar foto -->
+                <label for="inputFoto" class="boton-secundario">CAMBIAR FOTO</label>
+                <input type="file" id="inputFoto" accept="image/*" style="display: none;">
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="columna-derecha">
+                <div class="fila">
+                    <input id="nombre" type="text" placeholder="Nombre" />
+                    <input id="documento" type="text" placeholder="Documento de Identidad" />
+                </div>
+                <div class="fila">
+                    <input id="apellidos" type="text" placeholder="Apellidos" />
+                    <input id="institucion" type="text" placeholder="Institución Educativa" />
+                </div>
+                <div class="fila">
+                    <input id="correo" type="email" placeholder="Correo" />
+                </div>
+
+                <!-- Botones -->
+                <div class="botones-opciones">
+                    <div class="boton-secundario">CAMBIAR CONTRASEÑA</div>
+                    <div id="btnCerrarSesion" class="boton-secundario">CERRAR SESIÓN</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botón continuar -->
+        <button id="btnContinuar" class="boton-regresar">CONTINUAR</button>
+    </main>
+
+    <!-- Modal de confirmación -->
+    <div id="modalConfirmacion" class="modal">
+        <div class="modal-contenido">
+            <h3>¿Estás seguro que quieres cambiar los siguientes datos?</h3>
+            <ul id="listaCambios"></ul>
+            <div class="modal-botones">
+                <button id="btnConfirmar" class="btn-modal">Sí, guardar cambios</button>
+                <button id="btnCancelar" class="btn-modal cancelar">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script/perfil.js"></script>
+    <script src="./script/app.js"></script>
+</body>
+
+</html>

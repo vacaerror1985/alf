@@ -1,0 +1,48 @@
+@import './fonts/index.fonts.css';
+@import './header.css'; /* ya esta */
+@import './banner.css'; /* ya esta */
+@import './footer.css';
+@import './alfabetizacion.css'; /* ya esta */
+@import './impacts.css'; /* ya esta */
+@import './nosotros.css'; /* ya esta */
+@import './animations.css'; /* ya esta */
+@import './actividades.css';
+@import './horas.css';
+@import './perfil.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Roboto+Slab:wght@100..900&display=swap');
+
+/* Set up initial values */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Reusable classes */
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+}

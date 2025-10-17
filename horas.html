@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style/style.css">
+  <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+  <title>Horas Trabajo Social</title>
+
+</head>
+
+<body>
+
+  <header class="header">
+    <section class="container header__container">
+      <a href="#">
+        <div class="header__logo">
+          <img id="logo" src="./img/Logo proyecto Alf.png" alt="">
+          <p>Proyecto ALF</p>
+        </div>
+      </a>
+
+      <nav>
+        <i class="header__logo header__open"></i>
+        <ul class="header__menu">
+          <li class="header__close">
+            <i class="header__logo">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="48" height="48"
+                viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M18 6l-12 12"></path>
+                <path d="M6 6l12 12"></path>
+              </svg>
+            </i>
+          </li>
+
+          <li><a class="header__link header__link--active" href="./indexLogin.html">Inicio</a></li>
+          <li><a class="header__link" href="./indexLogin.html">Alfabetización</a></li>
+          <li><a class="header__link" href="./actividades.html">Actividades</a></li>
+          <li><a class="header__link" href="#Horas">Horas</a></li>
+          <li><a class="header__link" href="./indexLogin.html">Impactos</a></li>
+          <li><a class="header__link" href="./indexLogin.html">Sobre Nosotros</a></li>
+        </ul>
+      </nav>
+
+      <!-- 🔹 Menú de usuario (aparece cuando ya hay sesión iniciada) -->
+      <div class="user-menu">
+        <div class="user-avatar">
+          <img id="fotoUsuario" src="./img/icon.png" alt="Usuario">
+        </div>
+        <ul class="dropdown">
+          <li><a href="./perfil.html">👤 Perfil</a></li>
+          <li><a href="./index.html">🚪 Cerrar sesión</a></li>
+        </ul>
+      </div>
+
+    </section>
+  </header>
+
+  <!-- Imagen de cabecera con texto -->
+  <div class="main">
+    <h1>Horas Trabajo Social</h1>
+  </div>
+
+  <!-- Contenedor principal con botones al lado -->
+  <div class="main-content">
+
+    <!-- Botones a la izquierda -->
+    <div class="buttons">
+      <button onclick="location.href='./tabla2.html'">Seguimiento</button>
+      <p>Horas Sociales</p>
+    </div>
+
+    <!-- Galería de imágenes -->
+    <div class="gallery">
+      <a href="detalle1.html"><img src="./img/Carteleras.png" alt="Imagen 1"></a>
+      <a href="detalle2.html"><img src="./img/alfabetizar2.jpg" alt="Imagen 2"></a>
+      <a href="detalle3.html"><img src="./img/Trabajo Social.png" alt="Imagen 3"></a>
+    </div>
+
+  </div>
+
+  <div class="container">
+    <div class="description-box">
+      Trabajo Social, una disciplina académica que promueve el cambio y el desarrollo social, la cohesión social, y el
+      fortalecimiento y la liberación de las personas.
+    </div>
+
+    <h1>¿Por qué hacer estas horas?</h1>
+
+    <div class="description-box">
+      Hacer horas sociales es fundamental para el desarrollo integral de los estudiantes. No solo les permite aplicar
+      los
+      conocimientos adquiridos en su formación académica, sino que también les brinda la oportunidad de contribuir de
+      manera significativa a su comunidad. Al participar en proyectos de servicio social, los estudiantes pueden
+      desarrollar habilidades como trabajo en equipo, liderazgo, comunicación y resolución de problemas. Además, el
+      servicio social les ayuda a establecer vínculos con la comunidad y a comprender de cerca sus necesidades y
+      desafíos,
+      lo que les permite contribuir a la formación de ciudadanos responsables y comprometidos con su entorno.
+    </div>
+  </div>
+
+  <script src="./script/horas.js"></script>
+  <script src="./script/app.js"></script>
+
+</body>
+
+</html>

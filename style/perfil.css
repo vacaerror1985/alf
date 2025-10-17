@@ -1,0 +1,192 @@
+
+.titulo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.menu {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.btn {
+  background-color: #d8cfc8;
+  border-radius: 15px;
+  padding: 6px 14px;
+  cursor: text;
+  font-size: 13px;
+  user-select: text;
+  display: inline-block;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}
+
+.btn:hover {
+  background-color: #c5bfb4;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.btn.activo {
+  background-color: #e0d7d1;
+  color: #444;
+}
+
+.icono-usuario {
+  font-size: 20px;
+  margin-left: 10px;
+  user-select: none;
+  cursor: default;
+}
+
+.perfil h2 {
+  font-size: 26px;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #aaa;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.contenido-perfil {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.columna-izquierda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  background-color: #ccc;
+  border-radius: 50%;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.columna-derecha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 280px;
+}
+
+.fila {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.fila input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #d8cfc8;
+  color: #333;
+  user-select: text;
+  font-size: 14px;
+  transition: box-shadow 0.3s ease;
+}
+
+.fila input:focus {
+  outline: none;
+  box-shadow: 0 0 8px #f08a00;
+  background-color: #fff4e5;
+}
+
+.fila input::placeholder {
+  color: #555;
+  font-weight: bold;
+}
+
+.boton-secundario {
+  background-color: #d8cfc8;
+  border-radius: 15px;
+  padding: 10px 15px;
+  margin-top: 10px;
+  cursor: text;
+  font-size: 14px;
+  user-select: text;
+  display: inline-block;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.boton-secundario:hover {
+  background-color: #c5bfb4;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.botones-opciones {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.boton-regresar {
+  margin-top: 30px;
+  background-color: #d8cfc8;
+  border-radius: 15px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+  display: inline-block;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  width: fit-content;
+}
+
+.boton-regresar:hover {
+  background-color: #c5bfb4;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Modal */
+.modal {
+  display: none; /* oculto por defecto */
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-contenido {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-botones {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-modal {
+  background-color: #d8cfc8;
+  border-radius: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  font-weight: bold;
+  transition: background-color 0.3s ea
+}

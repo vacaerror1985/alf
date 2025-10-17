@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+  <title>Registro de Horas Trabajo Social</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f2f2f2;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    .info-estudiante {
+      background: #fff;
+      border: 1px solid #000;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+
+    .info-estudiante label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    .info-estudiante input {
+      flex: 1;
+      margin-left: 10px;
+      padding: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      background-color: #fff;
+    }
+
+    table,
+    th,
+    td {
+      border: 1px solid #000;
+    }
+
+    th,
+    td {
+      padding: 8px;
+      text-align: center;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    select {
+      width: 100%;
+      border: none;
+      background: transparent;
+      text-align: center;
+    }
+
+    input[readonly] {
+      background-color: #e0e0e0;
+      cursor: not-allowed;
+    }
+
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+
+    .controls div {
+      font-weight: bold;
+      font-size: 1.2em;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    button:hover {
+      background-color: #005fa3;
+    }
+
+    .firma-coordinador {
+      margin-top: 30px;
+      font-weight: bold;
+    }
+
+    .pagina {
+      margin-bottom: 50px;
+      page-break-after: always;
+      /* útil si luego se imprime */
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Registro de Horas de Trabajo Social</h2>
+
+  <!-- Encabezado de información del estudiante -->
+  <div class="info-estudiante" id="encabezado">
+    <label>Nombres y apellidos del estudiante:
+      <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+    </label>
+    <label>Teléfono:
+      <input type="text" id="telefono" placeholder="Ej: 3001234567">
+    </label>
+    <label>Lugar de realización de la práctica:
+      <input type="text" id="lugar" placeholder="Ej: Biblioteca Municipal">
+    </label>
+    <label>Grado:
+      <input type="text" id="grado" placeholder="Ej: 11°">
+    </label>
+    <label>Asesor de la práctica:
+      <input type="text" id="asesor" placeholder="Ej: Prof. Rodríguez">
+    </label>
+  </div>
+
+  <!-- Controles -->
+  <div class="controls">
+    <div>Acumulado de horas: <span id="acumulado">0</span> h</div>
+    <div>
+      <button onclick="guardarDatos()">Guardar</button>
+      <button onclick="nuevaPagina()">➕ Nueva Página</button>
+    </div>
+  </div>
+
+  <!-- Contenedor donde se agregarán las páginas -->
+  <div id="contenedor-paginas"></div>
+
+  <script>
+    const filas = 15;
+
+    // Actividades y horas fijas
+    const actividadesHoras = {
+      "Mantenimiento ambiental": 5,
+      "Alimentacion escolar": 2,
+      "Servicio biblioteca": 3,
+      "Alfabetizacion con primaria": 6
+    };
+
+    window.onload = function () {
+      nuevaPagina(); // Crear la primera tabla por defecto
+    };
+
+    // Generar tabla con encabezado y pie
+    function generarTabla() {
+      const pagina = document.createElement("div");
+      pagina.classList.add("pagina");
+
+      let tablaHTML = `
+        <table>
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Actividad</th>
+              <th>Horas</th>
+              <th>Firma del Estudiante</th>
+              <th>Firma Encargado</th>
+            </tr>
+          </thead>
+          <tbody>`;
+
+      for (let i = 0; i < filas; i++) {
+        tablaHTML += `
+          <tr>
+            <td><input type="date" class="editable" data-col="fecha"></td>
+            <td>
+              <select class="editable" data-col="actividad" onchange="actualizarHoras(this)">
+                <option value="">Seleccionar</option>
+                <option value="Mantenimiento ambiental">Mantenimiento ambiental</option>
+                <option value="Alimentacion escolar">Alimentacion escolar</option>
+                <option value="Servicio biblioteca">Servicio biblioteca</option>
+                <option value="Alfabetizacion con primaria">Alfabetizacion con primaria</option>
+              </select>
+            </td>
+            <td><input type="text" readonly data-col="horas"></td>
+            <td><input type="text" class="editable" data-col="firma_estudiante"></td>
+            <td><input type="text" readonly></td>
+          </tr>`;
+      }
+
+      tablaHTML += `
+          </tbody>
+        </table>
+        <div class="firma-coordinador">
+          Firma del coordinador del Servicio Social: _______________________________
+        </div>
+      `;
+
+      pagina.innerHTML = tablaHTML;
+      return pagina;
+    }
+
+    // Actualizar horas según actividad seleccionada
+    function actualizarHoras(elem) {
+      const row = elem.closest("tr");
+      const actividad = row.querySelector('select[data-col="actividad"]').value;
+      const horasInput = row.querySelector('input[data-col="horas"]');
+
+      if (actividad) {
+        horasInput.value = actividadesHoras[actividad] + " hr";
+      } else {
+        horasInput.value = "";
+      }
+
+      calcularAcumulado();
+    }
+
+    // Calcular acumulado
+    function calcularAcumulado() {
+      let totalHoras = 0;
+      document.querySelectorAll("tbody tr").forEach(row => {
+        const actividad = row.querySelector('select[data-col="actividad"]').value;
+        if (actividadesHoras[actividad]) {
+          totalHoras += actividadesHoras[actividad];
+        }
+      });
+      document.getElementById("acumulado").innerText = totalHoras;
+    }
+
+    // Guardar en localStorage
+    function guardarDatos() {
+      const datos = [];
+      document.querySelectorAll("tbody tr").forEach(row => {
+        const fila = {
+          fecha: row.querySelector('input[data-col="fecha"]').value,
+          actividad: row.querySelector('select[data-col="actividad"]').value,
+          horas: row.querySelector('input[data-col="horas"]').value,
+          firma_estudiante: row.querySelector('input[data-col="firma_estudiante"]').value
+        };
+        datos.push(fila);
+      });
+      localStorage.setItem("registroHoras", JSON.stringify(datos));
+      alert("¡Datos guardados!");
+    }
+
+    // Crear nueva página debajo
+    function nuevaPagina() {
+      const contenedor = document.getElementById("contenedor-paginas");
+
+      // Solo copiar encabezado si aún no está rellenado
+      if (!document.getElementById("nombre").value.trim()) {
+        alert("Primero llena el encabezado antes de agregar más páginas.");
+        return;
+      }
+
+      const nueva = generarTabla();
+      contenedor.appendChild(nueva);
+    }
+  </script>
+
+</body>
+
+</html>

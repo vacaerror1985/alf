@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+    <title>Proyecto ALF</title>
+
+</head>
+
+<body>
+    <header class="header">
+        <section class="container header__container">
+            <a href="#">
+                <div class="header__logo">
+                    <img id="logo" src="./img/Logo proyecto Alf.png" alt="">
+                    <p>Proyecto ALF</p>
+                </div>
+            </a>
+
+            <nav>
+                <i class="header__logo header__open"></i>
+                <ul class="header__menu">
+                    <li class="header__close">
+                        <i class="header__logo">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="48"
+                                height="48" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M18 6l-12 12"></path>
+                                <path d="M6 6l12 12"></path>
+                            </svg>
+                        </i>
+                    </li>
+
+                    <li><a class="header__link header__link--active" href="#">Inicio</a></li>
+                    <li><a class="header__link" href="#alfabetizacion">Alfabetización</a></li>
+                    <li><a class="header__link" href="./actividades.html">Actividades</a></li>
+                    <li><a class="header__link" href="./horas.html">Horas</a></li>
+                    <li><a class="header__link" href="#impacts">Impactos</a></li>
+                    <li><a class="header__link" href="#nosotros">Sobre Nosotros</a></li>
+                </ul>
+            </nav>
+
+            <!-- 🔹 Menú de usuario (aparece cuando ya hay sesión iniciada) -->
+            <div class="user-menu">
+                <div class="user-avatar">
+                    <img id="fotoUsuario" src="./img/icon.png" alt="Usuario">
+                </div>
+                <ul class="dropdown">
+                    <li><a href="./perfil.html">👤 Perfil</a></li>
+                    <li><a href="./index.html">🚪 Cerrar sesión</a></li>
+                </ul>
+            </div>
+
+        </section>
+    </header>
+
+
+    <main>
+        <section class="container banner">
+            <h1 class="banner__title">Proyecto ALF</h1>
+            <figure class="banner__image">
+                <img src="./img/proyectoALF.jpeg" alt="Colegio GALAN">
+            </figure>
+            <h2 class="banner__subtitle">
+                Vamos a ver cómo es eso de que la alfabetización es de gran relevancia para graduarse.
+            </h2>
+            <div class="banner__container-button">
+                <button type="button" class="banner__button">
+                    <a href="#alfabetizacion">Comenzar</a>
+                </button>
+            </div>
+        </section>
+
+        <section class="alfabetizacion" id="alfabetizacion">
+            <section class="container alfabetizacion__container">
+                <article class="alfabetizacion__item">
+                    <figure class="alfabetizacion__image">
+                        <img src="./img/alfabetizar1.jpg" alt="estudiantes" width="30px" height="30px">
+                    </figure>
+                    <div class="alfabetizacion__content reveal">
+                        <h2 class="alfabetizacion__title">¿Qué es la Alfabetización?</h2>
+                        <p class="alfabetizacion__description">La alfabetización en el undécimo grado se lleva a cabo
+                            como condición necesaria
+                            para la obtención del título de bachillerato. Más allá de ser un deber educativo, pretende
+                            promover la
+                            responsabilidad social en los alumnos, capacitándolos como ciudadanos que comprenden su
+                            entorno y las desigualdades
+                            presentes.</p>
+                        <button type="button" class="banner__button alfabetizacion__button">
+                            <a href="https://www.youtube.com/watch?v=smsDqjMsjZM" target="_blank">Ver
+                                más</a>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="alfabetizacion__item alfabetizacion__item--reverse">
+                    <figure class="alfabetizacion__image">
+                        <img src="./img/alfabetizar2.jpg" alt="estudiantes y carteles" width="30px" height="30px">
+                    </figure>
+                    <div class="alfabetizacion__content reveal">
+                        <h2 class="alfabetizacion__title">¿Cuál es su importancia?</h2>
+                        <p class="alfabetizacion__description">Este programa también contribuye a cultivar valores como
+                            la solidaridad, el
+                            respeto y el compromiso. Al impartir enseñanza, los estudiantes fortalecen su propio
+                            aprendizaje al mismo tiempo que
+                            apoyan a la comunidad, ayudando a aquellos que enfrentan retos en la lectura y la escritura.
+                        </p>
+                        <button type="button" class="banner__button alfabetizacion__button">
+                            <a href="https://www.youtube.com/watch?v=KkS5G712yNU" target="_blank">Ver más</a>
+                        </button>
+                    </div>
+                </article>
+            </section>
+        </section>
+
+        <section class="container impacts" id="impacts">
+            <h2 class="impacts__title reveal">Impactos</h2>
+            <section class="impacts__content">
+                <article class="impacts__item">
+                    <figure class="impacts__image">
+                        <img src="./img/Carteleras.png" alt="Environment Plastic Pollution">
+                    </figure>
+                    <div class="reveal">
+                        <h3 class="impacts__item-title">Reducción del analfabetismo</h3>
+                        <p class="impacts__description">La alfabetización permite que más personas aprendan a leer y
+                            escribir, lo que reduce el
+                            número de personas analfabetas en una comunidad, mejorando su calidad de vida.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="impacts__item">
+                    <figure class="impacts__image">
+                        <img src="./img/Trabajo Social.png" alt="Environment Plastic Pollution">
+                    </figure>
+                    <div class="reveal">
+                        <h3 class="impacts__item-title">Empoderamiento personal y social</h3>
+                        <p class="impacts__description">Quienes aprenden a leer y escribir ganan autonomía, pueden tomar
+                            decisiones informadas,
+                            acceder a oportunidades laborales y participar activamente en la sociedad.</p>
+                    </div>
+                </article>
+            </section>
+
+            <section class="impacts__content impacts__content--reversed">
+                <article class="impacts__item">
+                    <figure class="impacts__image">
+                        <img src="./img/impacto1.jpg" alt="Environment Plastic Pollution">
+                    </figure>
+                    <div class="reveal">
+                        <h3 class="impacts__item-title">Fomento de la equidad y justicia social</h3>
+                        <p class="impacts__description">Al brindar educación a quienes no la tuvieron, se combate la
+                            desigualdad social y se
+                            ofrece una segunda oportunidad a personas excluidas del sistema educativo.</p>
+                    </div>
+                </article>
+
+                <article class="impacts__item">
+                    <figure class="impacts__image">
+                        <img src="./img/impacto2.jpg" alt="Environment Plastic Pollution">
+                    </figure>
+                    <div class="reveal">
+                        <h3 class="impacts__item-title">Formación de ciudadanos solidarios</h3>
+                        <p class="impacts__description">Los estudiantes que participan como alfabetizadores desarrollan
+                            valores como la empatía
+                            y la responsabilidad social, fortaleciendo su compromiso con la comunidad.</p>
+                    </div>
+                </article>
+            </section>
+        </section>
+
+        <section class="container nosotros" id="nosotros">
+            <h2 class="nosotros__title reveal">Acerca de Nosotros</h2>
+            <section class="nosotros__content">
+                <article class="nosotros__item">
+                    <figure class="nosotros__image">
+                        <img src="./img/creado1.jpg" alt="Maylen">
+                    </figure>
+                    <div class="nosotros__item-content reveal">
+                        <h3 class="nosotros__item-title">Maylen Gomez</h3>
+                        <p class="nosotros__description">Desarrolladora web junior,apasionada por la programación buena
+                            en CSS.</p>
+                    </div>
+                </article>
+
+                <article class="nosotros__item">
+                    <figure class="nosotros__image">
+                        <img src="./img/creador2.jpg" alt="Stefanny">
+                    </figure>
+                    <div class="nosotros__item-content reveal">
+                        <h3 class="nosotros__item-title">Stefanny Garces</h3>
+                        <p class="nosotros__description">Desarrolladora web junior, apasionada por la programación buena
+                            en JS.</p>
+                    </div>
+                </article>
+
+                <article class="nosotros__item">
+                    <figure class="nosotros__image">
+                        <img src="./img/creador3.jpg" alt="Jhon Alex">
+                    </figure>
+                    <div class="nosotros__item-content reveal">
+                        <h3 class="nosotros__item-title">Jhon Alex Gonzalez</h3>
+                        <p class="nosotros__description">Desarrollador web junior, apasionado por la programación buena
+                            en HTML.</p>
+                    </div>
+                </article>
+
+                 <article class="nosotros__item">
+                    <figure class="nosotros__image">
+                        <img src="./img/creador4.jpg" alt="Juan Pablo">
+                    </figure>
+                    <div class="nosotros__item-content reveal">
+                        <h3 class="nosotros__item-title">Juan Pablo Zapata</h3>
+                        <p class="nosotros__description">Desarrollador web junior, apasionado por la programación
+                            bueno en BASE DE DATOS.</p>
+                    </div>
+                </article>
+            </section>
+        </section>
+        <br>
+        <br>
+        <br>
+
+    </main>
+
+    <footer class="footer">
+        <section class="container footer__container">
+            <a href="#" class="footer__link">
+                <i class="footer__icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-clover" width="32"
+                        height="32" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                        <path
+                            d="M12 10l-3.397 -3.44a2.104 2.104 0 0 1 0 -2.95a2.04 2.04 0 0 1 2.912 0l.485 .39l.485 -.39a2.04 2.04 0 0 1 2.912 0a2.104 2.104 0 0 1 0 2.95l-3.397 3.44z">
+                        </path>
+                        <path
+                            d="M12 14l-3.397 3.44a2.104 2.104 0 0 0 0 2.95a2.04 2.04 0 0 0 2.912 0l.485 -.39l.485 .39a2.04 2.04 0 0 0 2.912 0a2.104 2.104 0 0 0 0 -2.95l-3.397 -3.44z">
+                        </path>
+                        <path
+                            d="M14 12l3.44 -3.397a2.104 2.104 0 0 1 2.95 0a2.04 2.04 0 0 1 0 2.912l-.39 .485l.39 .485a2.04 2.04 0 0 1 0 2.912a2.104 2.104 0 0 1 -2.95 0l-3.44 -3.397z">
+                        </path>
+                        <path
+                            d="M10 12l-3.44 -3.397a2.104 2.104 0 0 0 -2.95 0a2.04 2.04 0 0 0 0 2.912l.39 .485l-.39 .485a2.04 2.04 0 0 0 0 2.912a2.104 2.104 0 0 0 2.95 0l3.44 -3.397z">
+                        </path>
+                    </svg>
+                </i>
+            </a>
+
+            <span id="copyright"></span>
+
+            <ul class="footer__socials">
+                <li>
+                    <a href="#" class="footer__link">
+                        <i class="footer__icon">
+
+                        </i>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="footer__link">
+                        <i class="footer__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-x"
+                                width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+                                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+                            </svg>
+                        </i>
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </footer>
+    <script src="./script/indexLogin.js"></script>
+     <script src="./script/app.js"></script>
+
+</body>
+
+</html>

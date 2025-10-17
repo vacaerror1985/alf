@@ -1,0 +1,24 @@
+*
+{
+    
+    background-color: darkgray;
+}
+
+
+button {
+    width: 125px;
+    height: 80px;
+    margin: 8px;
+    font-size: 200%;
+    border-radius: 10%;
+    background-color: white;
+    
+
+}
+#padre {
+    display: flex; 
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    margin-top: 10%;
+}

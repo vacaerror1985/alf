@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividades - ALF</title>
+  <link rel="stylesheet" href="./style/style.css" />
+  <link rel="shortcut icon" href="./img/Logo proyecto Alf.png" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="header">
+    <section class="container header__container">
+      <a href="#">
+        <div class="header__logo">
+          <img id="logo" src="./img/Logo proyecto Alf.png" alt="">
+          <p>Proyecto ALF</p>
+        </div>
+      </a>
+
+      <nav>
+        <i class="header__logo header__open"></i>
+        <ul class="header__menu">
+          <li class="header__close">
+            <i class="header__logo">
+              <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-x" width="48" height="48"
+                viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
+                <path d="M18 6l-12 12"></path>
+                <path d="M6 6l12 12"></path>
+              </svg>
+            </i>
+          </li>
+
+          <li><a class="header__link header__link--active" href="./indexLogin.html">Inicio</a></li>
+          <li><a class="header__link" href="./indexLogin.html">Alfabetización</a></li>
+          <li><a class="header__link" href="#actividades">Actividades</a></li>
+          <li><a class="header__link" href="./horas.html">Horas</a></li>
+          <li><a class="header__link" href="./indexLogin.html">Impactos</a></li>
+          <li><a class="header__link" href="./indexLogin.html">Sobre Nosotros</a></li>
+        </ul>
+      </nav>
+
+      <!-- 🔹 Menú de usuario (aparece cuando ya hay sesión iniciada) -->
+      <div class="user-menu">
+        <div class="user-avatar">
+          <img id="fotoUsuario" src="./img/icon.png" alt="Usuario">
+        </div>
+        <ul class="dropdown">
+          <li><a href="./perfil.html">👤 Perfil</a></li>
+          <li><a href="./index.html">🚪 Cerrar sesión</a></li>
+        </ul>
+      </div>
+
+    </section>
+  </header>
+
+
+  <main>
+    <h1 class="titulo">ACTIVIDADES</h1>
+    <p class="subtitulo">¡Aquí encontrarás las diversas actividades disponibles para completar tus horas sociales!</p>
+
+    <div class="slider-container">
+      <button class="slider-btn left" onclick="scrollSlider(-1)">&#10094;</button>
+
+      <div class="contenedor-cards" id="card-slider">
+
+
+        <!-- Tarjeta 1 -->
+        <div class="card">
+          <img src="./img/Ambiente.jpeg" alt="Mantenimiento Ambiental" />
+          <div class="contenido">
+            <h3>Mantenimiento ambiental</h3>
+            <p class="horas">5 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="card">
+          <img src="./img/biblioteca.jpg" alt="Servicio Biblioteca" />
+          <div class="contenido">
+            <h3>Servicio Biblioteca</h3>
+            <p class="horas">3 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="card">
+          <img src="./img/enseñar.jpg" alt="Alfabetización" />
+          <div class="contenido">
+            <h3>Alfabetización con primaria</h3>
+            <p class="horas">6 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 4 -->
+        <div class="card">
+          <img src="./img/ENTREGA-PAE.jpg" alt="Refrigerio" />
+          <div class="contenido">
+            <h3>Entrega de refrigerio</h3>
+            <p class="horas">2 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 5 -->
+        <div class="card">
+          <img src="./img/secretaria.jpg" alt="Secretaria" />
+          <div class="contenido">
+            <h3>Secretaria</h3>
+            <p class="horas">4 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 6 -->
+        <div class="card">
+          <img src="./img/biblioteca.jpg" alt="Clasificación de libros" />
+          <div class="contenido">
+            <h3>Clasificación de libros</h3>
+            <p class="horas">3 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 7 -->
+        <div class="card">
+          <img src="./img/consola.jpg" alt="Consola" />
+          <div class="contenido">
+            <h3>Consola</h3>
+            <p class="horas">3 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+
+
+        <!-- Tarjeta 8 -->
+        <div class="card">
+          <img src="./img/otro.jpeg" alt="otro" />
+          <div class="contenido">
+            <h3>Otro</h3>
+            <p class="horas">3 horas</p>
+            <span class="etiqueta">Disponible</span>
+            <button onclick="abrirPopup()">Participar</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="carousel-dots" id="carousel-dots"></div>
+
+
+      <button class="slider-btn right" onclick="scrollSlider(1)">&#10095;</button>
+    </div>
+  </main>
+
+
+  <script src="./script/actividades.js"></script>
+  <script src="./script/app.js"></script>
+</body>
+
+</html>
